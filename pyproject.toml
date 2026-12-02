@@ -1,0 +1,24 @@
+[project]
+name = "desert-agri-lab"
+version = "0.1.0"
+description = "Irrigation planning, salinity management and soil-sensor checks for hot, saline, water-scarce farms."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+desert-agri = "desert_agri.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["desert_agri"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
